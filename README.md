@@ -1,1 +1,1 @@
-# Python-Competition
+Competition Problem
